@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>เที่ยวภูเก็ต</title>
+<link rel="stylesheet" href="phuket.css">
+</head>
+<body>
+<nav>
+  <a href="#home">หน้าแรก</a>
+  <a href="#places">ที่เที่ยว</a>
+  <a href="#plan">แผน 1 วัน</a>
+  <a href="#tips">ข้อแนะนำ</a>
+  <button id="theme" type="button">โหมดมืด</button>
+</nav>
+
+<header id="home">
+  <img src="images/phuket-sea.svg" alt="ภาพวาดพระอาทิตย์ตกที่ทะเลภูเก็ต">
+  <h1>เที่ยวภูเก็ต</h1>
+  <p>ทะเล เมืองเก่า และจุดชมวิว บนเกาะใหญ่ที่สุดของไทย</p>
+</header>
+
+<main>
+<section id="places">
+  <h2>ที่เที่ยวแนะนำ</h2>
+  <div class="filters">
+    <button type="button" data-type="all" class="active">ทั้งหมด</button>
+    <button type="button" data-type="beach">ทะเล</button>
+    <button type="button" data-type="culture">วัดและเมือง</button>
+    <button type="button" data-type="view">จุดชมวิว</button>
+  </div>
+  <div class="grid">
+    <article data-type="beach">
+      <img src="images/phuket-beach.svg" alt="ภาพวาดชายหาด">
+      <h3>หาดป่าตอง</h3>
+      <p>หาดยอดนิยม คึกคัก มีกิจกรรมทางน้ำ ร้านอาหาร และถนนคนเดินยามค่ำ</p>
+    </article>
+    <article data-type="culture">
+      <img src="images/phuket-town.svg" alt="ภาพวาดตึกแถวสีสันสดใส">
+      <h3>ย่านเมืองเก่า</h3>
+      <p>ตึกชิโน-โปรตุกีสสีสวย คาเฟ่ และอาหารพื้นเมือง เหมาะกับการเดินถ่ายรูป</p>
+    </article>
+    <article data-type="culture">
+      <img src="images/phuket-temple.svg" alt="ภาพวาดวัดไทย">
+      <h3>วัดฉลอง</h3>
+      <p>วัดคู่บ้านคู่เมืองภูเก็ต ควรแต่งกายสุภาพ</p>
+    </article>
+    <article data-type="view">
+      <img src="images/phuket-sea.svg" alt="ภาพวาดพระอาทิตย์ตก">
+      <h3>แหลมพรหมเทพ</h3>
+      <p>จุดชมพระอาทิตย์ตกชื่อดังทางใต้ของเกาะ ควรไปถึงก่อนเย็น</p>
+    </article>
+  </div>
+</section>
+
+<section id="plan">
+  <h2>แผนเที่ยว 1 วัน</h2>
+  <ol>
+    <li><b>เช้า:</b> เดินเล่นย่านเมืองเก่าและกินติ่มซำ</li>
+    <li><b>สาย:</b> ไหว้พระที่วัดฉลอง</li>
+    <li><b>บ่าย:</b> พักผ่อนที่หาดกะตะ</li>
+    <li><b>เย็น:</b> ดูพระอาทิตย์ตกที่แหลมพรหมเทพ</li>
+  </ol>
+</section>
+
+<section id="tips">
+  <h2>ก่อนออกเดินทาง</h2>
+  <details><summary>ควรเตรียมอะไรไปบ้าง</summary><p>ครีมกันแดด หมวก น้ำดื่ม และชุดสุภาพสำหรับเข้าวัด</p></details>
+  <details><summary>เล่นน้ำทะเลต้องระวังอะไร</summary><p>ถ้ามีธงแดงห้ามลงเล่นน้ำ โดยเฉพาะหน้ามรสุมที่คลื่นแรง</p></details>
+  <details><summary>เดินทางในเกาะอย่างไร</summary><p>ใช้รถสองแถว แอปเรียกรถ หรือเช่ารถ ควรตกลงราคาก่อนขึ้นรถ</p></details>
+</section>
+</main>
+
+<footer>เว็บแนะนำที่เที่ยวภูเก็ต โปรเจกต์ Discovery Piscine</footer>
+<script src="phuket.js"></script>
+</body>
+</html>
