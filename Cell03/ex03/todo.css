@@ -1,0 +1,24 @@
+body {
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 0 16px;
+  font: 16px/1.5 sans-serif;
+}
+
+#new-task {
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+#ft_list {
+  margin-top: 16px;
+}
+
+.todo-item {
+  margin: 8px 0;
+  padding: 12px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
