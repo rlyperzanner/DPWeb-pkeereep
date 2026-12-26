@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    color: white;
+    text-align: center;
+}
+
+.image,
+.black {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image {
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+.first {
+    background-image: url("https://picsum.photos/id/237/1920/1080");
+}
+
+.second {
+    background-image: url("https://picsum.photos/id/1025/1920/1080");
+}
+
+.black {
+    background-color: black;
+}
