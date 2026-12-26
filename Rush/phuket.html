@@ -1,78 +1,86 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>เที่ยวภูเก็ต</title>
+<title>Discover Phuket</title>
 <link rel="stylesheet" href="phuket.css">
 </head>
 <body>
 <nav>
-  <a href="#home">หน้าแรก</a>
-  <a href="#places">ที่เที่ยว</a>
-  <a href="#plan">แผน 1 วัน</a>
-  <a href="#tips">ข้อแนะนำ</a>
-  <button id="theme" type="button">โหมดมืด</button>
+  <a href="#home">Home</a>
+  <a href="#places">Places</a>
+  <a href="#plan">One-Day Plan</a>
+  <a href="#tips">Tips</a>
+  <button id="theme" type="button">Dark mode</button>
 </nav>
 
 <header id="home">
-  <img src="images/phuket-sea.svg" alt="ภาพวาดพระอาทิตย์ตกที่ทะเลภูเก็ต">
-  <h1>เที่ยวภูเก็ต</h1>
-  <p>ทะเล เมืองเก่า และจุดชมวิว บนเกาะใหญ่ที่สุดของไทย</p>
+  <img src="images/phuket-sea.png" alt="Sunset at Promthep Cape">
+  <h1>Discover Phuket</h1>
+  <p>Beaches, old streets and viewpoints on Thailand's largest island</p>
 </header>
 
 <main>
 <section id="places">
-  <h2>ที่เที่ยวแนะนำ</h2>
+  <h2>Places to Visit</h2>
   <div class="filters">
-    <button type="button" data-type="all" class="active">ทั้งหมด</button>
-    <button type="button" data-type="beach">ทะเล</button>
-    <button type="button" data-type="culture">วัดและเมือง</button>
-    <button type="button" data-type="view">จุดชมวิว</button>
+    <button type="button" data-type="all" class="active">All</button>
+    <button type="button" data-type="beach">Beach</button>
+    <button type="button" data-type="culture">Culture</button>
+    <button type="button" data-type="view">Viewpoint</button>
   </div>
   <div class="grid">
     <article data-type="beach">
-      <img src="images/phuket-beach.svg" alt="ภาพวาดชายหาด">
-      <h3>หาดป่าตอง</h3>
-      <p>หาดยอดนิยม คึกคัก มีกิจกรรมทางน้ำ ร้านอาหาร และถนนคนเดินยามค่ำ</p>
+      <img src="images/phuket-beach.png" alt="Patong Beach">
+      <h3>Patong Beach</h3>
+      <p>A lively beach with water sports, restaurants and nightlife.</p>
     </article>
     <article data-type="culture">
-      <img src="images/phuket-town.svg" alt="ภาพวาดตึกแถวสีสันสดใส">
-      <h3>ย่านเมืองเก่า</h3>
-      <p>ตึกชิโน-โปรตุกีสสีสวย คาเฟ่ และอาหารพื้นเมือง เหมาะกับการเดินถ่ายรูป</p>
+      <img src="images/phuket-town.png" alt="Thalang Road in Old Phuket Town">
+      <h3>Old Phuket Town</h3>
+      <p>Colorful Sino-Portuguese shophouses, cafes and local food.</p>
     </article>
     <article data-type="culture">
-      <img src="images/phuket-temple.svg" alt="ภาพวาดวัดไทย">
-      <h3>วัดฉลอง</h3>
-      <p>วัดคู่บ้านคู่เมืองภูเก็ต ควรแต่งกายสุภาพ</p>
+      <img src="images/phuket-temple.png" alt="Wat Chalong temple">
+      <h3>Wat Chalong</h3>
+      <p>Phuket's best-known Buddhist temple. Please dress politely.</p>
     </article>
     <article data-type="view">
-      <img src="images/phuket-sea.svg" alt="ภาพวาดพระอาทิตย์ตก">
-      <h3>แหลมพรหมเทพ</h3>
-      <p>จุดชมพระอาทิตย์ตกชื่อดังทางใต้ของเกาะ ควรไปถึงก่อนเย็น</p>
+      <img src="images/phuket-sea.png" alt="Sunset at Promthep Cape">
+      <h3>Promthep Cape</h3>
+      <p>A famous sunset viewpoint at the southern tip of the island.</p>
     </article>
   </div>
 </section>
 
 <section id="plan">
-  <h2>แผนเที่ยว 1 วัน</h2>
+  <h2>One-Day Plan</h2>
   <ol>
-    <li><b>เช้า:</b> เดินเล่นย่านเมืองเก่าและกินติ่มซำ</li>
-    <li><b>สาย:</b> ไหว้พระที่วัดฉลอง</li>
-    <li><b>บ่าย:</b> พักผ่อนที่หาดกะตะ</li>
-    <li><b>เย็น:</b> ดูพระอาทิตย์ตกที่แหลมพรหมเทพ</li>
+    <li><b>Morning:</b> Walk around Old Phuket Town and enjoy dim sum</li>
+    <li><b>Late morning:</b> Visit Wat Chalong</li>
+    <li><b>Afternoon:</b> Relax at Kata Beach</li>
+    <li><b>Evening:</b> Watch the sunset at Promthep Cape</li>
   </ol>
 </section>
 
 <section id="tips">
-  <h2>ก่อนออกเดินทาง</h2>
-  <details><summary>ควรเตรียมอะไรไปบ้าง</summary><p>ครีมกันแดด หมวก น้ำดื่ม และชุดสุภาพสำหรับเข้าวัด</p></details>
-  <details><summary>เล่นน้ำทะเลต้องระวังอะไร</summary><p>ถ้ามีธงแดงห้ามลงเล่นน้ำ โดยเฉพาะหน้ามรสุมที่คลื่นแรง</p></details>
-  <details><summary>เดินทางในเกาะอย่างไร</summary><p>ใช้รถสองแถว แอปเรียกรถ หรือเช่ารถ ควรตกลงราคาก่อนขึ้นรถ</p></details>
+  <h2>Before You Go</h2>
+  <details><summary>What should I bring?</summary><p>Sunscreen, a hat, water and modest clothes for temples.</p></details>
+  <details><summary>Is it safe to swim?</summary><p>Never swim where there are red flags, especially in the monsoon season.</p></details>
+  <details><summary>How do I get around?</summary><p>Use local buses, ride apps or a rental car. Agree on the fare first.</p></details>
 </section>
 </main>
 
-<footer>เว็บแนะนำที่เที่ยวภูเก็ต โปรเจกต์ Discovery Piscine</footer>
+<footer>
+    <p>Discovery Piscine project<br>Created by Pannawat</p>
+  <small>Photos (resized) from Wikimedia Commons:
+    <a href="https://commons.wikimedia.org/wiki/File:Patong_Beach_in_Phuket.jpg">Patong by Ewong17</a>,
+    <a href="https://commons.wikimedia.org/wiki/File:Thalang_Road,_Old_Phuket_Town.jpg">Old Town by Christophe95 (CC BY-SA 4.0)</a>,
+    <a href="https://commons.wikimedia.org/wiki/File:Wat_Chalong_-_Phuket.jpg">Wat Chalong by Valeria Bolotova (CC BY 2.0)</a>,
+    <a href="https://commons.wikimedia.org/wiki/File:Beautiful_Sunset_on_Promthep_Cape,_Phuket_island,_Thailand.jpg">Promthep by Phuket@photographer.net (CC BY 2.0)</a>
+  </small>
+</footer>
 <script src="phuket.js"></script>
 </body>
 </html>

@@ -1,7 +1,7 @@
 const themeButton = document.getElementById("theme");
 themeButton.addEventListener("click", function () {
     const isDark = document.body.classList.toggle("dark");
-    themeButton.textContent = isDark ? "โหมดสว่าง" : "โหมดมืด";
+    themeButton.textContent = isDark ? "Light mode" : "Dark mode";
 });
 
 const filterButtons = document.querySelectorAll(".filters button");
